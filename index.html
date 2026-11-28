@@ -17,18 +17,34 @@
       background-color: #0b2545;
       color: #ffffff;
       text-align: center;
-      padding: 50px 20px;
+      padding: 55px 20px;
     }
     header h1 {
-      font-size: 2.5rem;
-      margin: 0 0 15px 0;
+      font-size: 2.6rem;
+      margin: 0 0 18px 0;
       letter-spacing: 0.5px;
     }
-    .tagline {
-      font-size: 1.4rem;
+    .tagline-primary {
+      font-size: 1.5rem;
       color: #ffd166;
-      margin: 6px 0;
+      margin: 0 auto 14px auto;
       font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+    .tagline-divider {
+      width: 80px;
+      height: 2px;
+      background-color: #ffd166;
+      border: none;
+      margin: 14px auto;
+    }
+    .tagline-secondary {
+      font-size: 1.25rem;
+      color: #e0e8f5;
+      margin: 14px 0 0 0;
+      font-style: italic;
+      font-weight: normal;
+      letter-spacing: 1px;
     }
     main {
       max-width: 800px;
@@ -88,8 +104,9 @@
 
   <header>
     <h1>Insight Discovery Labs</h1>
-    <p class="tagline">Clarity You Can See</p>
-    <p class="tagline">Confusion to Confidence</p>
+    <p class="tagline-primary">Clarity You Can See</p>
+    <hr class="tagline-divider">
+    <p class="tagline-secondary">From Confusion to Confidence</p>
   </header>
 
   <main>
